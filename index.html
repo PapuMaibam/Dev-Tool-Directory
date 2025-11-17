@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dev Tools Directory</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- hidden checkbox controls the light/dark theme -->
+  <div class="app">
+    <div class="container">
+      <header>
+        <div class="brand">          
+          <div>
+            <h1>Dev Tools Directory</h1>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label for="theme-toggle" class="theme-switch" title="Toggle light / dark">
+            <span class="dot"></span>
+            <span class="chip">Theme</span>
+          </label>
+
+          <div class="search" role="search" aria-label="Search dev tools">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle></svg>
+            <input placeholder="Search tools " />
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <div class="grid">
+
+          <article class="card">
+            <div class="icon vscode" aria-hidden="true">VS</div>
+            <div class="meta">
+              <h3>Visual Studio Code</h3>
+              <p>A fast, flexible editor built for powerful coding across many languages. Great for JavaScript, Python, Go and more.</p>
+              <div class="tags"><span class="tag">Editor</span><span class="tag">Extensions</span><span class="tag">Debugging</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon git" aria-hidden="true">Gt</div>
+            <div class="meta">
+              <h3>Git</h3>
+              <p>A powerful version control system enabling efficient tracking, branching, and collaboration.</p>
+              <div class="tags"><span class="tag">VCS</span><span class="tag">CLI</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon github" aria-hidden="true">GH</div>
+            <div class="meta">
+              <h3>GitHub</h3>
+              <p>A complete platform for managing repositories, reviews, automation, issues, and packages.</p>
+              <div class="tags"><span class="tag">Hosting</span><span class="tag">CI/CD</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon docker" aria-hidden="true">Dc</div>
+            <div class="meta">
+              <h3>Docker</h3>
+              <p>A platform that packages applications and dependencies into consistent, portable environments</p>
+              <div class="tags"><span class="tag">Containers</span><span class="tag">DevOps</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon chrome" aria-hidden="true">CD</div>
+            <div class="meta">
+              <h3>Chrome DevTools</h3>
+              <p>Native browser developer tools used to analyze webpage structure, debug scripts, monitor performance, and check accessibility compliance.</p>
+              <div class="tags"><span class="tag">Debug</span><span class="tag">Performance</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon node" aria-hidden="true">Nd</div>
+            <div class="meta">
+              <h3>Node.js</h3>
+              <p>A JavaScript execution environment designed for high-performance server-side apps, bundled with package managers like npm and npx</p>
+              <div class="tags"><span class="tag">Runtime</span><span class="tag">Package Manager</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon eslint" aria-hidden="true">ES</div>
+            <div class="meta">
+              <h3>ESLint</h3>
+              <p>Extensible code analysis tool for JS and TS that enforces style rules and catches common errors before runtime.</p>
+              <div class="tags"><span class="tag">Lint</span><span class="tag">Quality</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon webpack" aria-hidden="true">WP</div>
+            <div class="meta">
+              <h3>Webpack</h3>
+              <p>A powerful JavaScript bundler that transforms, optimizes, and splits code to improve performance and load times.</p>
+              <div class="tags"><span class="tag">Bundler</span><span class="tag">Build</span></div>
+            </div>
+          </article>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
